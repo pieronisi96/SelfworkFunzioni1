@@ -22,7 +22,7 @@ do {
 let giocatore1 = sommaLancioDadi(lancioDadi);
 let giocatore2 = sommaLancioDadi(lancioDadi);
 
-// controllo delle possibili vincite
+// controllo dei possibili vincitori o del pari merito
 if (giocatore1 > giocatore2) {
     console.log(`Vince il giocatore 1 con un totale di ${giocatore1}`);
     
